@@ -1,4 +1,4 @@
-\# AWS High Availability Web Application Deployment
+ AWS High Availability Web Application Deployment
 
 
 
@@ -6,7 +6,7 @@ A cloud deployment project demonstrating a scalable and highly available web app
 
 
 
-\## Project Overview
+ Project Overview
 
 
 
@@ -18,7 +18,7 @@ The frontend is hosted on Amazon S3 and delivered globally through Amazon CloudF
 
 
 
-\## Architecture Diagram
+ Architecture Diagram
 
 
 
@@ -26,13 +26,13 @@ The frontend is hosted on Amazon S3 and delivered globally through Amazon CloudF
 
 
 
-\## AWS Services Used
+ AWS Services Used
 
 
 
 | AWS Service | Purpose |
 
-|---|---|
+----x------x------x------
 
 | Amazon S3 | Stores frontend static files |
 
@@ -50,7 +50,7 @@ The frontend is hosted on Amazon S3 and delivered globally through Amazon CloudF
 
 
 
-\## Architecture Flow
+Architecture Flow
 
 
 
@@ -66,87 +66,87 @@ The frontend is hosted on Amazon S3 and delivered globally through Amazon CloudF
 
 
 
-\## Key Features
+Key Features
 
 
 
-\- Static frontend hosting using Amazon S3.
+ Static frontend hosting using Amazon S3.
 
-\- Secure S3 origin access through CloudFront OAC.
+ Secure S3 origin access through CloudFront OAC.
 
-\- Global content delivery using CloudFront.
+ Global content delivery using CloudFront.
 
-\- HTTPS-enabled application access.
+ HTTPS-enabled application access.
 
-\- Backend deployment on Amazon EC2.
+ Backend deployment on Amazon EC2.
 
-\- Load balancing through an Application Load Balancer.
+ Load balancing through an Application Load Balancer.
 
-\- Auto Scaling Group configuration.
+ Auto Scaling Group configuration.
 
-\- Cloud-hosted MongoDB database.
-
-
-
-\## Deployment Screenshots
+ Cloud-hosted MongoDB database.
 
 
 
-\### 1. CloudFront Distribution
+ Deployment Screenshots
+
+
+
+ 1. CloudFront Distribution
 
 !\[CloudFront](ScreenShoot/01-cloudfront.png.png)
 
 
 
-\### 2. S3 Bucket
+ 2. S3 Bucket
 
 !\[S3 Bucket](ScreenShoot/02-s3-bucket.png.png)
 
 
 
-\### 3. S3 Frontend Objects
+ 3. S3 Frontend Objects
 
 !\[S3 Objects](ScreenShoot/03-s3-objects.png.png)
 
 
 
-\### 4. EC2 Instance
+ 4. EC2 Instance
 
 !\[EC2 Instance](ScreenShoot/04-ec2-instance.png.png)
 
 
 
-\### 5. Application Load Balancer
+ 5. Application Load Balancer
 
 !\[Application Load Balancer](ScreenShoot/05-alb.png.png)
 
 
 
-\### 6. Target Group Health
+ 6. Target Group Health
 
 !\[Target Group](ScreenShoot/06-target-group.png.png)
 
 
 
-\### 7. Auto Scaling Group
+ 7. Auto Scaling Group
 
 !\[Auto Scaling Group](ScreenShoot/07-auto-scaling.png.png)
 
 
 
-\### 8. Security Group
+ 8. Security Group
 
 !\[Security Group](ScreenShoot/08-security-group.png.png)
 
 
 
-\### 9. API Working
+ 9. API Working
 
 !\[API Working](ScreenShoot/09-api-working.png.png)
 
 
 
-\### 10. Backend Server
+ 10. Backend Server
 
 !\[Backend Server](ScreenShoot/10-backend-server.png.png)
 
@@ -160,7 +160,7 @@ The objective of this project is to gain practical experience with AWS cloud inf
 
 
 
-\## Author
+ Author
 
 
 
