@@ -1,14 +1,28 @@
-\# AWS High Availability Deployment
+\# AWS High Availability Web Application Deployment
+
+
+
+A cloud deployment project demonstrating a scalable and highly available web application architecture using Amazon Web Services (AWS).
 
 
 
 \## Project Overview
 
-This project demonstrates the deployment of a highly available web application infrastructure on Amazon Web Services (AWS).
+
+
+This project demonstrates how to deploy a web application using AWS cloud infrastructure.
 
 
 
-The infrastructure uses multiple AWS services to provide scalability, reliability, and secure content delivery.
+The frontend is hosted on Amazon S3 and delivered globally through Amazon CloudFront. The backend runs on Amazon EC2 instances behind an Application Load Balancer (ALB), with an Auto Scaling Group (ASG) configured for scalability. MongoDB Atlas is used as the cloud database.
+
+
+
+\## Architecture Diagram
+
+
+
+!\[AWS Architecture Diagram](aws-architecture.png)
 
 
 
@@ -16,19 +30,23 @@ The infrastructure uses multiple AWS services to provide scalability, reliabilit
 
 
 
-\- \*\*Amazon S3:\*\* Frontend static file storage.
+| AWS Service | Purpose |
 
-\- \*\*Amazon CloudFront:\*\* Global content delivery and HTTPS access.
+|---|---|
 
-\- \*\*Amazon EC2:\*\* Backend application hosting.
+| Amazon S3 | Stores frontend static files |
 
-\- \*\*Application Load Balancer (ALB):\*\* Distributes incoming backend traffic.
+| Amazon CloudFront | Global content delivery and HTTPS |
 
-\- \*\*Auto Scaling Group (ASG):\*\* Supports backend scalability and instance recovery.
+| Amazon EC2 | Hosts the backend application |
 
-\- \*\*MongoDB Atlas:\*\* Cloud database.
+| Application Load Balancer | Distributes incoming API traffic |
 
-\- \*\*IAM:\*\* AWS access and permissions management.
+| Auto Scaling Group | Supports backend scalability and instance recovery |
+
+| IAM | Manages AWS access and permissions |
+
+| MongoDB Atlas | Cloud database |
 
 
 
@@ -36,18 +54,15 @@ The infrastructure uses multiple AWS services to provide scalability, reliabilit
 
 
 
-1\. Users access the application through CloudFront.
+1\. Users access the frontend application through CloudFront.
 
 2\. CloudFront retrieves frontend files from a private S3 bucket using Origin Access Control (OAC).
 
-3\. Frontend communicates with the backend API through the Application Load Balancer.
+3\. The frontend communicates with the backend API through the Application Load Balancer.
 
-4\. ALB forwards requests to backend EC2 instances.
+4\. The ALB forwards API requests to backend EC2 instances.
 
-5\. Backend communicates with MongoDB Atlas.
-
-
-   !\[AWS Architecture Diagram](aws-architecture.png)
+5\. The backend communicates with MongoDB Atlas to manage application data.
 
 
 
@@ -55,15 +70,17 @@ The infrastructure uses multiple AWS services to provide scalability, reliabilit
 
 
 
-\- Static frontend hosting on Amazon S3.
+\- Static frontend hosting using Amazon S3.
 
-\- Secure S3 access through CloudFront OAC.
+\- Secure S3 origin access through CloudFront OAC.
 
 \- Global content delivery using CloudFront.
 
-\- Backend deployment on EC2.
+\- HTTPS-enabled application access.
 
-\- Load balancing using ALB.
+\- Backend deployment on Amazon EC2.
+
+\- Load balancing through an Application Load Balancer.
 
 \- Auto Scaling Group configuration.
 
@@ -71,11 +88,75 @@ The infrastructure uses multiple AWS services to provide scalability, reliabilit
 
 
 
-\## Project Goal
+\## Deployment Screenshots
 
 
 
-To demonstrate practical AWS cloud deployment skills, high availability concepts, scalability, and infrastructure integration.
+\### 1. CloudFront Distribution
+
+!\[CloudFront](ScreenShoot/01-cloudfront.png)
+
+
+
+\### 2. S3 Bucket
+
+!\[S3 Bucket](ScreenShoot/02-s3-bucket.png)
+
+
+
+\### 3. S3 Frontend Objects
+
+!\[S3 Objects](ScreenShoot/03-s3-objects.png)
+
+
+
+\### 4. EC2 Instance
+
+!\[EC2 Instance](ScreenShoot/04-ec2-instance.png)
+
+
+
+\### 5. Application Load Balancer
+
+!\[Application Load Balancer](ScreenShoot/05-alb.png)
+
+
+
+\### 6. Target Group Health
+
+!\[Target Group](ScreenShoot/06-target-group.png)
+
+
+
+\### 7. Auto Scaling Group
+
+!\[Auto Scaling Group](ScreenShoot/07-auto-scaling.png)
+
+
+
+\### 8. Security Group
+
+!\[Security Group](ScreenShoot/08-security-group.png)
+
+
+
+\### 9. API Working
+
+!\[API Working](ScreenShoot/09-api-working.png)
+
+
+
+\### 10. Backend Server
+
+!\[Backend Server](ScreenShoot/10-backend-server.png)
+
+
+
+\## Project Objective
+
+
+
+The objective of this project is to gain practical experience with AWS cloud infrastructure, application deployment, load balancing, scalability, secure content delivery, and cloud database integration.
 
 
 
