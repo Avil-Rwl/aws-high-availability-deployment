@@ -45,6 +45,8 @@ The infrastructure uses multiple AWS services to provide scalability, reliabilit
 4\. ALB forwards requests to backend EC2 instances.
 
 5\. Backend communicates with MongoDB Atlas.
+
+
    !\[AWS Architecture Diagram](aws-architecture.png)
 
 
