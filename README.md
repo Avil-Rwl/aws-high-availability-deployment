@@ -94,65 +94,65 @@ Key Features
 
  1. CloudFront Distribution
 
-!\[CloudFront](ScreenShoot/01-cloudfront.png.png)
+   !\[CloudFront](ScreenShoot/01-cloudfront.png.png)
 
 
 
  2. S3 Bucket
 
-!\[S3 Bucket](ScreenShoot/02-s3-bucket.png.png)
+  !\[S3 Bucket](ScreenShoot/02-s3-bucket.png.png)
 
 
 
  3. S3 Frontend Objects
 
-!\[S3 Objects](ScreenShoot/03-s3-objects.png.png)
+   !\[S3 Objects](ScreenShoot/03-s3-objects.png.png)
 
 
 
  4. EC2 Instance
 
-!\[EC2 Instance](ScreenShoot/04-ec2-instance.png.png)
+   !\[EC2 Instance](ScreenShoot/04-ec2-instance.png.png)
 
 
 
  5. Application Load Balancer
 
-!\[Application Load Balancer](ScreenShoot/05-alb.png.png)
+    !\[Application Load Balancer](ScreenShoot/05-alb.png.png)
 
 
 
  6. Target Group Health
 
-!\[Target Group](ScreenShoot/06-target-group.png.png)
+    !\[Target Group](ScreenShoot/06-target-group.png.png)
 
 
 
  7. Auto Scaling Group
 
-!\[Auto Scaling Group](ScreenShoot/07-auto-scaling.png.png)
+   !\[Auto Scaling Group](ScreenShoot/07-auto-scaling.png.png)
 
 
 
  8. Security Group
 
-!\[Security Group](ScreenShoot/08-security-group.png.png)
+   !\[Security Group](ScreenShoot/08-security-group.png.png)
 
 
 
  9. API Working
 
-!\[API Working](ScreenShoot/09-api-working.png.png)
+    !\[API Working](ScreenShoot/09-api-working.png.png)
 
 
 
  10. Backend Server
 
-!\[Backend Server](ScreenShoot/10-backend-server.png.png)
+   !\[Backend Server](ScreenShoot/10-backend-server.png.png)
 
 
 
-\## Project Objective
+ Project Objective
 
 
 
