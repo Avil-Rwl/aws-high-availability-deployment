@@ -14,7 +14,7 @@ The frontend is hosted on Amazon S3 and delivered globally through Amazon CloudF
 
 ## Architecture Diagram
 
-![AWS Architecture Diagram](aws-architecture.png.png)
+![AWS Architecture Diagram]aws-architecture.png
 
 ---
 
